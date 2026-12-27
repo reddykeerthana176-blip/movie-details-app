@@ -1,0 +1,7 @@
+node_modules/
+key.json
+key.json.json
+key*.json
+.env
+.env.*
+!.env.example
